@@ -2,11 +2,11 @@
   "name": "node_sqlite_ts",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "dist/sqliteRepo.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "watch": "npx tsc -w",
-    "run": "node dist/index.js"
+    "run": "node dist/sqliteRepo.js"
   },
   "keywords": [],
   "author": "",
