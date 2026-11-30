@@ -7,7 +7,16 @@
 </head>
 <body>
     <header>
-        <nav></nav>
+        <nav>
+            <ul>
+                <li>
+                    <a asp-action="Index" asp-controller="Home">Strona główna</a>
+                </li>
+                 <li>
+                    <a asp-action="List" asp-controller="Students">Lista studentów</a>
+                </li>
+            </ul>
+        </nav>
     </header>
     <main>
         @RenderBody()
