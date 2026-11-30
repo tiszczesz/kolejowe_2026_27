@@ -13,7 +13,7 @@ async function createDatabase() {
 }
 
 // 2. Dodanie tabeli Books
-async function createBooksTable(database: any) {
+async function createBooksTable(database: DatabaseSync) {
   await runAsync(() => {
     const sql = `
       CREATE TABLE IF NOT EXISTS Books (
@@ -30,7 +30,7 @@ async function createBooksTable(database: any) {
 }
 
 // 3. Wypełnienie przykładowych danych
-async function populateSampleData(database: any) {
+async function populateSampleData(database: DatabaseSync) {
   const books = [
     { title: "Harry Potter i Kamień Filozoficzny", author: "J.K. Rowling", year: 1997, isbn: "978-0747532699" },
     { title: "Władca Pierścieni: Drużyna Pierścienia", author: "J.R.R. Tolkien", year: 1954, isbn: "978-0544003415" },
@@ -53,7 +53,7 @@ async function populateSampleData(database: any) {
 }
 
 // 4. Odczyt danych z bazy
-async function readBooksData(database: any) {
+async function readBooksData(database: DatabaseSync) {
   const books = await runAsync(() => {
     const select = database.prepare("SELECT * FROM Books");
     return select.all();
@@ -71,7 +71,7 @@ async function readBooksData(database: any) {
 }
 
 // 5. Funkcja zamykająca bazę
-async function closeDatabase(database: any) {
+async function closeDatabase(database: DatabaseSync) {
   await runAsync(() => database.close());
   console.log("\n✓ Baza danych została zamknięta");
 }
