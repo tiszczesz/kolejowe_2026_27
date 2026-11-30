@@ -19,7 +19,9 @@ namespace cw10_mvc.Controllers
         }
         public ActionResult List()
         {
-            List<string> colors = new(){"white", "black", "red", "blue", "yellow"};
+            List<string> colors = 
+            new(){"white", "black",
+             "red", "blue", "yellow"};
             return View(colors);
         }
 
