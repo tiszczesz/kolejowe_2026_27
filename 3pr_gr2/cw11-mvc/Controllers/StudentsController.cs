@@ -34,8 +34,8 @@ namespace cw11_mvc.Controllers
         [HttpPost]
         public IActionResult AddStudent(Student student)
         {
-            MyStudents.Add(student);
-            return RedirectToAction("List");
+            ViewBag.newStudent = student;
+            return View();
         }
 
     }

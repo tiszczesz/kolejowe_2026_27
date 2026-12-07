@@ -7,3 +7,11 @@
     <input type="number" asp-for="Age" placeholder="Dodaj wiek"><br />
     <button type="submit">Dodaj studenta</button>
 </form>
+<hr />
+@if (ViewBag.newStudent != null)
+{
+    <p>
+        @ViewBag.newStudent.FirstName
+        @ViewBag.newStudent.LastName
+    </p>
+}
