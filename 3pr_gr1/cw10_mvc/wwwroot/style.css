@@ -1,0 +1,32 @@
+header{
+    background-color: lightsalmon;
+    
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(56, 15, 15);
+}
+nav a:hover{
+    color: brown;
+    text-decoration: underline;
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 5px;
+    background-color: lightsalmon;
+
+}
