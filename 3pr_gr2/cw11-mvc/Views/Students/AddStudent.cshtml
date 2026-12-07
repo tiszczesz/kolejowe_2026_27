@@ -1,0 +1,9 @@
+﻿@model Student
+
+<h3>Dodawanie nowego studenta</h3>
+<form asp-action="AddStudent" method="post">
+    <input type="text" asp-for="FirstName" placeholder="Dodaj imię"><br />
+    <input type="text" asp-for="LastName" placeholder="Dodaj nazwisko"><br />
+    <input type="number" asp-for="Age" placeholder="Dodaj wiek"><br />
+    <button type="submit">Dodaj studenta</button>
+</form>
