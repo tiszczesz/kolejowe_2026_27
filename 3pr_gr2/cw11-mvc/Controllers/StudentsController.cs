@@ -30,7 +30,7 @@ namespace cw11_mvc.Controllers
         {
             return View();
         }
-        //wykonanie akcji dodania studenta do listy
+        //wykonanie akcji nowy student
         [HttpPost]
         public IActionResult AddStudent(Student student)
         {
