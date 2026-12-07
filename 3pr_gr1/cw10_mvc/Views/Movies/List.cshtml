@@ -1,0 +1,24 @@
+﻿@model List<Movie>
+
+<h3>Lista filmów</h3>
+<table>
+    <tr>
+        <th>Lp</th>
+        <th>Tytuł</th>
+        <th>Reżyser</th>
+        <th>Rok produkcji</th>
+    </tr>
+    @{
+        int lp = 0;
+    }
+    @foreach (Movie m in Model)
+    {
+        lp++;
+        <tr>
+            <td class="right">@lp</td>
+            <td>@m.Title</td>
+            <td>@m.Director</td>
+            <td class="right">@m.Year</td>
+        </tr>
+    }
+</table>
