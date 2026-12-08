@@ -1,16 +1,20 @@
-import type { Person } from "../Models/Person"
-import personPng from './assert/person.png';
+import type { Person } from "../Models/Person";
+import "./PersonInfo.css"
+import personPng from "../assets/person.png";
 
 type Props = {
-    person:Person
-}
+  person: Person;
+};
 
 const PersonInfo = (props: Props) => {
   return (
     <div className="person">
-        <h4>{props.person.firstname} {props.person.lastname}</h4>
+      <h4>
+        {props.person.firstname} {props.person.lastname}
+      </h4>
+      <img src={personPng} alt="obrazek" />
     </div>
-  )
-}
+  );
+};
 
-export default PersonInfo
+export default PersonInfo;

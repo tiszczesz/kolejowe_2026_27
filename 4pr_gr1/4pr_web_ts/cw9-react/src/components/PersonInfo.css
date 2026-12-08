@@ -1,0 +1,8 @@
+.person{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border: solid 1px brown;
+    box-shadow: 5px 5px 5px rgb(112, 61, 61);
+    margin: 10px;
+}
