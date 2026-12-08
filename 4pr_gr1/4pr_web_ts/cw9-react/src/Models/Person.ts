@@ -2,7 +2,7 @@ export type Person = {
     firstname:string;
     lastname:string;
     age:number;
-    gender:"male"|"female"
+    gender?:"male"|"female"
 }
 export const  persons : Person[] = [
     { firstname: "Anna", lastname: "Kowalska", age: 28, gender: "female" },
