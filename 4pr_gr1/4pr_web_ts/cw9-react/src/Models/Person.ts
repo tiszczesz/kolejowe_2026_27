@@ -5,10 +5,10 @@ export type Person = {
     gender?:"male"|"female"
 }
 export const  persons : Person[] = [
-    { firstname: "Anna", lastname: "Kowalska", age: 28, gender: "female" },
+    { firstname: "Anna", lastname: "Kowalska", age: 16, gender: "female" },
     { firstname: "Jan", lastname: "Nowak", age: 34, gender: "male" },
     { firstname: "Katarzyna", lastname: "Wiśniewska", age: 22, gender: "female" },
-    { firstname: "Piotr", lastname: "Wójcik", age: 41, gender: "male" },
+    { firstname: "Piotr", lastname: "Wójcik", age: 13, gender: "male" },
     { firstname: "Marta", lastname: "Kamińska", age: 31, gender: "female" },
     { firstname: "Tomasz", lastname: "Lewandowski", age: 26, gender: "male" },
     { firstname: "Agnieszka", lastname: "Zielińska", age: 37, gender: "female" },

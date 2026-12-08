@@ -1,4 +1,5 @@
 .person{
+    width: 200px;
     display: flex;
     justify-content: space-between;
     padding: 10px;
