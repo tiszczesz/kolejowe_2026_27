@@ -1,5 +1,5 @@
 import type { Person } from "../Models/Person"
-
+import personPng from './assert/person.png';
 
 type Props = {
     person:Person
@@ -7,7 +7,9 @@ type Props = {
 
 const PersonInfo = (props: Props) => {
   return (
-    <div>PersonInfo</div>
+    <div className="person">
+        <h4>{props.person.firstname} {props.person.lastname}</h4>
+    </div>
   )
 }
 
