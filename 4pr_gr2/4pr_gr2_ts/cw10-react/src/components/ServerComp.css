@@ -1,0 +1,9 @@
+.server{
+    padding: 5px;
+    margin: 20px;
+    width: 400px;
+    border: solid black 1px;
+    border-radius: 5px;
+    display: flex;
+    gap: 20px;
+}
