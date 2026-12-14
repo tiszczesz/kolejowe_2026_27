@@ -14,7 +14,7 @@ namespace cw12_files.Controllers
         public ActionResult List()
         {
             var books = _repo.GetAll();
-            return View();
+            return View(books);
         }
 
     }
