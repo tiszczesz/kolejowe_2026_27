@@ -1,0 +1,53 @@
+using System;
+
+namespace cw12_files.Models;
+
+public class FileRepoBooks : IRepoBooks
+{
+    private string filename;
+    public List<Book> Books;
+    public FileRepoBooks(string filename = "books.json")
+    {
+        this.filename = filename;
+        LoadFromFile(filename);
+    }
+
+    private void LoadFromFile(string filename)
+    {
+        if (File.Exists(filename))
+        {
+            string json = File.ReadAllText(filename);
+            Books = System.Text.Json.JsonSerializer
+                 .Deserialize<List<Book>>(json) ?? new List<Book>();
+        }
+        else
+        {
+            Books = new List<Book>();
+        }
+    }
+
+    public void DeleteBook(Book book)
+    {
+        throw new NotImplementedException();
+    }
+
+    public List<Book> GetAll()
+    {
+        throw new NotImplementedException();
+    }
+
+    public Book? GetById(int id)
+    {
+        throw new NotImplementedException();
+    }
+
+    public void InsertBook(Book book)
+    {
+        throw new NotImplementedException();
+    }
+
+    public void UpdateBook(Book book)
+    {
+        throw new NotImplementedException();
+    }
+}
