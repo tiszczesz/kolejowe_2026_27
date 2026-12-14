@@ -22,4 +22,19 @@ public class FileMovieRepo
         .Deserialize<List<Movie>>(json) ?? new List<Movie>();
     }
 
+    public void AddMovie(Movie movie)
+    {
+        Movies.Add(movie);
+        SaveToFile();
+    }
+
+    private void SaveToFile()
+    {
+        string json = System.Text.Json.JsonSerializer
+        .Serialize(Movies, new System.Text.Json.JsonSerializerOptions
+        {
+            WriteIndented = true
+        });
+        File.WriteAllText(filename,json);
+    }
 }
