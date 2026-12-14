@@ -43,7 +43,18 @@ public class FileRepoBooks : IRepoBooks
 
     public void InsertBook(Book book)
     {
-        throw new NotImplementedException();
+        Books.Add(book);
+        SaveToFile();
+    }
+
+    private void SaveToFile()
+    {
+        string jsonBooks = System.Text.Json.JsonSerializer
+        .Serialize(Books, new System.Text.Json.JsonSerializerOptions
+        {
+            WriteIndented = true
+        });
+        File.WriteAllText(filename,jsonBooks);
     }
 
     public void UpdateBook(Book book)

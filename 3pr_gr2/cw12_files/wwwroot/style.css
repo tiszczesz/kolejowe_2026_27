@@ -1,0 +1,22 @@
+nav ul{
+    list-style: none;
+    margin: 0;
+    display: flex;
+    gap: 30px;
+}
+header{
+    background-color: burlywood;
+    padding: 20px;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(73, 73, 73);
+}
+nav a:hover{
+    text-decoration: underline;
+    color: black;
+}

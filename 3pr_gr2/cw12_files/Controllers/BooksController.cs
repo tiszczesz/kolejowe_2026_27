@@ -16,6 +16,21 @@ namespace cw12_files.Controllers
             var books = _repo.GetAll();
             return View(books);
         }
+        [HttpGet]
+        public IActionResult AddBook()
+        {
+            return View();
+        }
+         [HttpPost]
+        public IActionResult AddBook(Book book)
+        {
+            if (ModelState.IsValid)
+            {
+                _repo.InsertBook(book);
+                return RedirectToAction(nameof(List));
+            }
+            return View();
+        }
 
     }
 }
