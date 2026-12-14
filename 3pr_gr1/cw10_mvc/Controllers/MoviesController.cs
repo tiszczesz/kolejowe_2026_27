@@ -1,3 +1,4 @@
+using System.Diagnostics.Eventing.Reader;
 using cw10_mvc.Models;
 using Microsoft.AspNetCore.Mvc;
 
@@ -5,10 +6,23 @@ namespace cw10_mvc.Controllers
 {
     public class MoviesController : Controller
     {
+        private FileMovieRepo _repo;
+        public MoviesController()
+        {
+            _repo = new FileMovieRepo();
+        }
         // GET: MoviesController
         public ActionResult List()
         {
-            List<Movie> movies = new()
+            //List<Movie> movies = LoadFromMemory();
+            List<Movie> movies = _repo.Movies;
+            //widok wyświetli wszystkie filmy w tabli
+            return View(movies);
+        }
+
+        private static List<Movie> LoadFromMemory()
+        {
+            return new()
             {
                 new Movie { Id = 1, Title = "Inception",
                 Director = "Christopher Nolan", Year = 2010 },
@@ -26,10 +40,29 @@ namespace cw10_mvc.Controllers
                 Director = "Bong Joon-ho", Year = 2019 },
                 new Movie { Id = 8, Title = "The Lord of the Rings: The Fellowship of the Ring",
                 Director = "Peter Jackson", Year = 2001 },
-                
+
             };
-            //widok wyświetli wszystkie filmy w tabli
-            return View(movies);
+        }
+
+        //pusty formularz do wypełnienia przez użytkownika
+        [HttpGet]
+        public IActionResult AddMovie()
+        {
+            return View();
+        }
+
+        //po naciśnięciu przycisku submit formularza wywołuje się metoda 
+        // AddMovie z parametrem Movie movie
+         [HttpPost]
+        public IActionResult AddMovie(Movie movie)
+        {
+            if (ModelState.IsValid)
+            {
+                //wyświetlenie pod formularzem
+                //zamiast name używamy asp-for="Title"
+            }
+            //znowu formularz tylko z błędami
+            return View();
         }
 
     }
