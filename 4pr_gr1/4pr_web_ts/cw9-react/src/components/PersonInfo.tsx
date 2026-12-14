@@ -21,7 +21,9 @@ const PersonInfo = (props: Props) => {
       >
         {props.person.firstname} {props.person.lastname}
       </h4>
-      <img src={personPng} alt="obrazek" />
+      <div>
+        <img src={personPng} alt="obrazek" />
+      </div>
     </div>
   );
 };
