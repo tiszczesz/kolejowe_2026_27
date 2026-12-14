@@ -58,8 +58,8 @@ namespace cw10_mvc.Controllers
         {
             if (ModelState.IsValid)
             {
-                //wyświetlenie pod formularzem
-                //zamiast name używamy asp-for="Title"
+                _repo.AddMovie(movie);
+                return RedirectToAction(nameof(List));
             }
             //znowu formularz tylko z błędami
             return View();
