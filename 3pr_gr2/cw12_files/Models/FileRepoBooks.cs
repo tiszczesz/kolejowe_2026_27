@@ -33,7 +33,7 @@ public class FileRepoBooks : IRepoBooks
 
     public List<Book> GetAll()
     {
-        throw new NotImplementedException();
+        return Books ?? new List<Book>();
     }
 
     public Book? GetById(int id)
@@ -49,5 +49,11 @@ public class FileRepoBooks : IRepoBooks
     public void UpdateBook(Book book)
     {
         throw new NotImplementedException();
+    }
+    public int GetLastRepo()
+    {
+        return (Books != null && Books.Count > 0) ?
+        Books.Max((b) => b.Id) : 0;
+
     }
 }
